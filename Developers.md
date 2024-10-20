@@ -47,6 +47,10 @@ depend: ['ServerKeyboardBridge']
     }
 ```
 
+# Q&A
+**Q. Can I use translatable text ?**
+A. Yes! Available for name, description and category
+
 # How does the plugin works
 ```
 [CLIENT] connect to the server
