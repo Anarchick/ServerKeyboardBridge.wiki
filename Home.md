@@ -9,5 +9,5 @@ The version is formatted as "x.x.x" for "PROTOCOL.UPDATE.FIX"
 
 I will only update client version based on the popular Minecraft version from [bstats](https://bstats.org/global/bukkit).
 
-# Support
+## Support
 If you require support or have questions, open an issue on this GitHub repo.
