@@ -4,7 +4,7 @@ When you download the .zip you will get multiple .jar files. Some are for client
 **Fabric**
 1. Install [Fabric](https://fabricmc.net/use/installer/)
 2. Download [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) and put it in your mods folder.
-3. Download [ServerKeyboardBridge](https://github.com/Anarchick/ServerKeyboardBridge/releases) this realease contains 2 files for mod and server
+3. Download [ServerKeyboardBridge](https://github.com/Anarchick/ServerKeyboardBridge/releases) this realease contains files for mod and server
 4. Place the mod jar file in your mods folder
 
 # Q&A
