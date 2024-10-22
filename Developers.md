@@ -1,12 +1,11 @@
 Using ServerKeyboardBridge is very easy !
 
+Download the plugin and put it to your libs folder.
+
 # build.gradle:
 ```gradle
-repositories {
-    maven { url "https://jitpack.io" } // Github repositories
-}
 dependencies {
-    compileOnly //TODO
+    compileOnly fileTree(include: ['*.jar'], dir: 'libs')
 }
 ```
 
