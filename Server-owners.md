@@ -6,7 +6,11 @@ When you download the .zip you will get multiple .jar files. Some are for client
 3. Restart the server to create config file
 4. Edit plugins/ServerKeyboardBridge/config.yml
 
-Note : This plugin has no effect if not associated with the other dependant plugin using it
+# Note
+- This plugin has no effect if not associated with the other dependant plugin using it.
+- If you don't want a specific player to be kicked or received message you can give him the permission "serverkeyboardbridge.bypass.kickPlayerIfNoMod" and "serverkeyboardbridge.bypass.messageIfNoMod"
+- Configuration messages use the MiniMessage format [(Web editor)](https://docs.papermc.io/misc/tools/minimessage-web-editor)
+
 
 # Q&A
 **Q. What is the minimum server version ?**
