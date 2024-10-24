@@ -11,7 +11,7 @@ dependencies {
 
 # plugin.yml
 ```yml
-depend: ['ServerKeyboardBridge']
+softdepend: ['ServerKeyboardBridge']
 ```
 
 # Register a new Key input
