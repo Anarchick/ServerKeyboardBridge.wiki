@@ -25,7 +25,7 @@ on key pressed with id "horse":
 on key release with id "cmdMenu":
     # Check if player is not in any GUI
     if event-boolean is false:
-        make event-player execute command "/say hi"
+        make event-player execute command "/menu"
 
 on skb player join:
     send "<lime>%event-player% has join the game with ServerKeyBoardBridge-%event-string%" to console
